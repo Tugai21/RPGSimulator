@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\rpgsimulator\\rpgsimulator\\facade\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|solutionrelative:rpgsimulator\\facade\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\rpgsimulator\\rpgsimulator\\facade\\equipmentswapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|solutionrelative:rpgsimulator\\facade\\equipmentswapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\rpgsimulator\\rpgsimulator\\facade\\equipmentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|solutionrelative:rpgsimulator\\facade\\equipmentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\rpgsimulator\\rpgsimulator\\command\\attackcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|solutionrelative:rpgsimulator\\command\\attackcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\rpgsimulator\\rpgsimulator\\builder\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E0F584-748C-490A-BCCB-A6D7FDAA450C}|RPGSimulator\\RPGSimulator.csproj|solutionrelative:rpgsimulator\\builder\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "RPGSimulator\\Facade\\InventoryManager.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\InventoryManager.cs",
+              "RelativeToolTip": "RPGSimulator\\Facade\\InventoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:09:50.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EquipmentSwapper.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\EquipmentSwapper.cs",
+              "RelativeDocumentMoniker": "RPGSimulator\\Facade\\EquipmentSwapper.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\EquipmentSwapper.cs",
+              "RelativeToolTip": "RPGSimulator\\Facade\\EquipmentSwapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:09:26.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipmentValidator.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\EquipmentValidator.cs",
+              "RelativeDocumentMoniker": "RPGSimulator\\Facade\\EquipmentValidator.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Facade\\EquipmentValidator.cs",
+              "RelativeToolTip": "RPGSimulator\\Facade\\EquipmentValidator.cs",
+              "ViewState": "AgIAAAQAAAAAMTMzMzMLwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:08:34.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttackCommand.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Command\\AttackCommand.cs",
+              "RelativeDocumentMoniker": "RPGSimulator\\Command\\AttackCommand.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Command\\AttackCommand.cs",
+              "RelativeToolTip": "RPGSimulator\\Command\\AttackCommand.cs",
+              "ViewState": "AgIAAA4AAABAlpmZmZkVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:02:20.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Builder\\Hero.cs",
+              "RelativeDocumentMoniker": "RPGSimulator\\Builder\\Hero.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\RPGSimulator\\RPGSimulator\\Builder\\Hero.cs",
+              "RelativeToolTip": "RPGSimulator\\Builder\\Hero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:47:01.156Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
